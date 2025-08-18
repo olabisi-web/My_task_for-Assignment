@@ -1,0 +1,8 @@
+friends1 = input("best_friends: ")
+friends2= input("best friends: ")
+friends3= input("best friends: ")
+friends4= input("best friends: ")
+friends5= input("best friends: ")
+friends = print(friends1, friends2, friends3, friends4, friends5)
+order = reversed(friends)
+print(order)

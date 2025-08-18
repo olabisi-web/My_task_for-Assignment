@@ -1,0 +1,6 @@
+dishes1 = input("nigerain_dishes 1: ")
+dishes2 = input("nigerian_dishes 2 : ")
+dishes3 = input("nigerian_dishes 3 : ")
+dishes_list = (dishes1, dishes2, dishes3)
+print(dishes_list)
+print(f"{dishes1}\n {dishes2}\n {dishes3}")
